@@ -1,7 +1,7 @@
 url: https://circuitverse.org/
-status: up
-code: 200
-responseTime: 444
-lastUpdated: 2026-12-17T02:57:16.064Z
+status: down
+code: 500
+responseTime: 956
+lastUpdated: 2026-12-17T22:53:12.310Z
 startTime: 2021-05-23T10:37:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
