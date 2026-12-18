@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/circuitverse.org.ico",
     "slug": "main-platform",
     "status": "down",
-    "uptime": "92.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.57%",
-    "uptimeYear": "99.41%",
+    "uptime": "92.84%",
+    "uptimeDay": "78.85%",
+    "uptimeWeek": "96.98%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "99.35%",
     "time": 737,
-    "timeDay": 700,
-    "timeWeek": 654,
-    "timeMonth": 540,
-    "timeYear": 710,
+    "timeDay": 792,
+    "timeWeek": 651,
+    "timeMonth": 543,
+    "timeYear": 708,
     "dailyMinutesDown": {
       "2026-01-21": 138,
       "2026-01-23": 44,
@@ -28,7 +28,9 @@
       "2026-07-20": 467,
       "2026-07-19": 349,
       "2026-08-21": 49,
-      "2026-11-25": 626
+      "2026-11-25": 626,
+      "2026-12-18": 238,
+      "2026-12-17": 67
     }
   },
   {
@@ -43,9 +45,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 250,
-    "timeDay": 203,
-    "timeWeek": 202,
-    "timeMonth": 204,
+    "timeDay": 161,
+    "timeWeek": 197,
+    "timeMonth": 203,
     "timeYear": 246,
     "dailyMinutesDown": {
       "2026-02-02": 306
@@ -63,9 +65,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 338,
-    "timeDay": 277,
-    "timeWeek": 279,
-    "timeMonth": 249,
+    "timeDay": 364,
+    "timeWeek": 290,
+    "timeMonth": 252,
     "timeYear": 303,
     "dailyMinutesDown": {
       "2026-01-27": 26,
